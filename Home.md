@@ -1,4 +1,4 @@
-Welcome to the splunk-sdk-csharp-pcl wiki!
+# Splunk SDK for C# PCL
 
 
-[Issuing a new release](todo)
+### [[Issuing a New Release|Release]]
