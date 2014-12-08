@@ -28,3 +28,23 @@ these steps are only meant to be taken by the SDK maintainers.
   - README.md
   - CHANGELOG.md
   - Properties->Assembly Information for all projects under '1. src'
+- [ ] Run the test suite on the full test matrix.
+- [ ] Run all the examples.
+- [ ] Merge develop to master
+  - `git checkout master`
+  - `git merge --no-ff -m "Release 2.0" develop`
+  - `git commit`
+- [ ] Tag the commit as 2.0
+  - `git tag 2.0`
+- [ ] Push everything to GitHub
+  - `git push origin master`
+  - `git push --tags`
+- [ ] Delete any temporary branches
+  - Make sure to keep `master` and `develop`
+- [ ] Tell MyGet to rebuild the package, [credentials are available on the internal Confluence](https://confluence.splunk.com/display/PROD/C%23+SDK+2.0+release+checklist)
+- [ ] Push from MyGet to NuGet
+- [ ] Create a zip file and MD5 and SHA-512 hashes for the docs team
+  - `curl 'https://codeload.github.com/splunk/splunk-sdk-csharp-pcl/zip/master' > splunk_sdk_csharp_pcl-2.0.zip`
+  - `md5 splunk_sdk_csharp_pcl-2.0-beta.zip >  splunk_sdk_csharp_pcl-2.0.zip.md5`
+  - `shasum -a 512 splunk_sdk_csharp_pcl-2.0-beta.zip > splunk_sdk_csharp_pcl-2.0.zip.sha512`
+  - Email the three files to the docs team to stage for posting to the website
