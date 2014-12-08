@@ -12,7 +12,7 @@ these steps are only meant to be taken by the SDK maintainers.
 * Update changelog.
 * Run test suite on full test matrix.
 * Run all examples.
-* Run all dev.splunk.com code samples.
+* Run all [dev.splunk.com](http://dev.splunk.com) code samples.
 * Remove old temporary branches. This includes feature branches, old release branches, and most branches that have been merged to develop.
 
 ### Release Steps
