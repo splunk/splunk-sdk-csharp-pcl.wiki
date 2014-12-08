@@ -19,10 +19,8 @@ these steps are only meant to be taken by the SDK maintainers.
 
 - [ ] Read through all of these release instructions, and update them if necessary. The version numbers at least will often need updating.
 - [ ] Remove old temporary branches. This includes feature branches, old release branches, and most branches that have been merged to develop.
-- [ ] Create a release branch off of develop. This avoids problems if anyone else is merging code into develop while you are trying to release.
-  - git checkout develop
-  - git branch release/2.1
-  - git checkout release/2.1
+- [ ] (Optional) Create a release branch off of develop. This avoids problems if anyone else is merging code into develop while you are trying to release.
+  - If using this strategy, follow the branching steps from the other Splunk SDKs.
 - [ ] Update the CHANGELOG.
 - [ ] Update the version number wherever it appears in the SDK. The known places are:
   - README.md
