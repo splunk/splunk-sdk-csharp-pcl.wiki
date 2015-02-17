@@ -1,7 +1,7 @@
-# Splunk SDK for JavaScript Release Instructions
+# Splunk SDK for C# PCL Release Instructions
 
 These are instructions on the various steps necessary to cut out a new
-release of the Splunk SDK for JavaScript. Even though the instructions are public,
+release of the Splunk SDK for C# PCL. Even though the instructions are public,
 these steps are only meant to be taken by the SDK maintainers.
 
 ### Prerequisites
@@ -30,10 +30,10 @@ these steps are only meant to be taken by the SDK maintainers.
 - [ ] Run all the examples.
 - [ ] Merge develop to master
   - `git checkout master`
-  - `git merge --no-ff -m "Release 2.1" develop`
+  - `git merge --no-ff -m "Release 2.1.2" develop`
   - `git commit`
-- [ ] Tag the commit as 2.1
-  - `git tag 2.1`
+- [ ] Tag the commit as 2.1.2
+  - `git tag 2.1.2`
 - [ ] Push everything to GitHub
   - `git push origin master`
   - `git push --tags`
@@ -42,7 +42,7 @@ these steps are only meant to be taken by the SDK maintainers.
 - [ ] Tell MyGet to rebuild the package, [credentials are available on the internal Confluence](https://confluence.splunk.com/display/PROD/C%23+SDK+2.0+release+checklist)
 - [ ] Push from MyGet to NuGet
 - [ ] Create a zip file and MD5 and SHA-512 hashes for the docs team
-  - `curl 'https://codeload.github.com/splunk/splunk-sdk-csharp-pcl/zip/master' > splunk_sdk_csharp_pcl-2.1.zip`
-  - `md5 splunk_sdk_csharp_pcl-2.1-beta.zip >  splunk_sdk_csharp_pcl-2.1.zip.md5`
-  - `shasum -a 512 splunk_sdk_csharp_pcl-2.1-beta.zip > splunk_sdk_csharp_pcl-2.1.zip.sha512`
+  - `curl 'https://codeload.github.com/splunk/splunk-sdk-csharp-pcl/zip/master' > splunk_sdk_csharp_pcl-2.1.2.zip`
+  - `md5 splunk_sdk_csharp_pcl-2.1.2-beta.zip >  splunk_sdk_csharp_pcl-2.1.2.zip.md5`
+  - `shasum -a 512 splunk_sdk_csharp_pcl-2.1.2-beta.zip > splunk_sdk_csharp_pcl-2.1.2.zip.sha512`
   - Email the three files to the docs team to stage for posting to the website
