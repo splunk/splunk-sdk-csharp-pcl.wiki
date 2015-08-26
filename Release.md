@@ -31,10 +31,10 @@ these steps are only meant to be taken by the SDK maintainers.
 - [ ] Run all the examples.
 - [ ] Merge develop to master
   - `git checkout master`
-  - `git merge --no-ff -m "Release 2.1.2" develop`
+  - `git merge --no-ff -m "Release 2.2.0" develop`
   - `git commit`
-- [ ] Tag the commit as 2.1.2
-  - `git tag 2.1.2`
+- [ ] Tag the commit as 2.2.0
+  - `git tag 2.2.0`
 - [ ] Push everything to GitHub
   - `git push origin master`
   - `git push --tags`
