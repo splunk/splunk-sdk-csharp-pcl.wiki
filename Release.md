@@ -17,6 +17,7 @@ these steps are only meant to be taken by the SDK maintainers.
 
 ### Release Steps
 
+- [ ] **Install the code contracts extension for Visual Studio, run a rebuild, and make sure there aren't any code contracts related errors.**
 - [ ] Read through all of these release instructions, and update them if necessary. The version numbers at least will often need updating.
 - [ ] Remove old temporary branches. This includes feature branches, old release branches, and most branches that have been merged to develop.
 - [ ] Optional: Create a release branch off of develop. This avoids problems if anyone else is merging code into develop while you are trying to release.
