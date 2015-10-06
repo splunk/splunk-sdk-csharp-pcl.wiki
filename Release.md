@@ -29,6 +29,7 @@ these steps are only meant to be taken by the SDK maintainers.
   - CHANGELOG.md
   - Properties->Assembly Information for all projects under '1. src'
   - Rebuild the solution to make the version number changes in code
+  - **Update the user agent version in `Context.cs`**
 - [ ] Run the test suite on the full test matrix.
 - [ ] Run all the examples.
 - [ ] Merge develop to master
