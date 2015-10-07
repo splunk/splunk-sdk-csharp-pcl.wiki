@@ -19,6 +19,7 @@ these steps are only meant to be taken by the SDK maintainers.
 
 - [ ] **Install the [code contracts extension for Visual Studio](https://visualstudiogallery.msdn.microsoft.com/1ec7db13-3363-46c9-851f-1ce455f66970), run a rebuild, and make sure there aren't any code contracts related errors.**
 - [ ] Check the myget development feed, update the package number there, run another build manually. Go to the packages section and make sure both packages have the updated number (ie: both packages were built successfully).
+- [ ] Manually test the nuget packages from myget in Visual Studio 2013 and 2015 by adding the myget feed as a nuget package source and running a simple test program using the SDK.
 - [ ] Read through all of these release instructions, and update them if necessary. The version numbers at least will often need updating.
 - [ ] Remove old temporary branches. This includes feature branches, old release branches, and most branches that have been merged to develop.
 - [ ] Optional: Create a release branch off of develop. This avoids problems if anyone else is merging code into develop while you are trying to release.
