@@ -51,4 +51,9 @@ these steps are only meant to be taken by the SDK maintainers.
   - `curl 'https://codeload.github.com/splunk/splunk-sdk-csharp-pcl/zip/master' > splunk_sdk_csharp_pcl-2.2.6.zip`
   - `md5 splunk_sdk_csharp_pcl-2.2.6-beta.zip >  splunk_sdk_csharp_pcl-2.2.6.zip.md5`
   - `shasum -a 512 splunk_sdk_csharp_pcl-2.2.6-beta.zip > splunk_sdk_csharp_pcl-2.2.6.zip.sha512`
-  - Email the three files to the docs team to stage for posting to the website
+  - Generate & email files to the docs team to stage for posting to the website
+    - Open the project file in Sandcastle `docs/Splunk.Client/Splunk.Client.shfbproj`
+    - Click build
+    - zip the `docs/Splunk.Client/Help/html/` directory
+    - do the previous 3 steps for the `docs/Splunk.ModularInputs/Splunk.ModularInputs.shfbproj` project and zipping the `docs/Splunk.ModularInputs/Help/html/`
+    - Send both zipped files to the docs team
