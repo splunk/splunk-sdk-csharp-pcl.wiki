@@ -45,6 +45,7 @@ these steps are only meant to be taken by the SDK maintainers.
   - `git push --tags`
 - [ ] Delete any temporary branches
   - Make sure to keep `master` and `develop`
+- [ ] Merge back from master into develop to capture the version changes and CHANGELOG updates 
 - [ ] Tell MyGet to rebuild the package, [credentials are available on the internal Confluence](https://confluence.splunk.com/display/PROD/C%23+SDK+2.0+release+checklist)
 - [ ] Push from MyGet to NuGet
 - [ ] Create a zip file and MD5 and SHA-512 hashes for the docs team
