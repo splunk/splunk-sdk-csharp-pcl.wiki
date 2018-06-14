@@ -37,9 +37,9 @@ these steps are only meant to be taken by the SDK maintainers.
 - [ ] Merge develop to master
   - `git checkout master`
   - `git pull`
-  - `git merge --no-ff -m "Release 2.2.6" develop`
-- [ ] Tag the commit as 2.2.6
-  - `git tag 2.2.6`
+  - `git merge --no-ff -m "Release 2.2.8" develop`
+- [ ] Tag the commit as 2.2.8
+  - `git tag 2.2.8`
 - [ ] Push everything to GitHub
   - `git push origin master`
   - `git push --tags`
@@ -48,9 +48,9 @@ these steps are only meant to be taken by the SDK maintainers.
 - [ ] Tell MyGet to rebuild the package, [credentials are available on the internal Confluence](https://confluence.splunk.com/display/PROD/C%23+SDK+2.0+release+checklist)
 - [ ] Push from MyGet to NuGet
 - [ ] Create a zip file and MD5 and SHA-512 hashes for the docs team
-  - `curl 'https://codeload.github.com/splunk/splunk-sdk-csharp-pcl/zip/master' > splunk_sdk_csharp_pcl-2.2.6.zip`
-  - `md5 splunk_sdk_csharp_pcl-2.2.6-beta.zip >  splunk_sdk_csharp_pcl-2.2.6.zip.md5`
-  - `shasum -a 512 splunk_sdk_csharp_pcl-2.2.6-beta.zip > splunk_sdk_csharp_pcl-2.2.6.zip.sha512`
+  - `curl 'https://codeload.github.com/splunk/splunk-sdk-csharp-pcl/zip/master' > splunk_sdk_csharp_pcl-2.2.8.zip`
+  - `md5 splunk_sdk_csharp_pcl-2.2.8-beta.zip >  splunk_sdk_csharp_pcl-2.2.8.zip.md5`
+  - `shasum -a 512 splunk_sdk_csharp_pcl-2.2.8-beta.zip > splunk_sdk_csharp_pcl-2.2.8.zip.sha512`
   - Generate & email files to the docs team to stage for posting to the website
     - Open the project file in Sandcastle `docs/Splunk.Client/Splunk.Client.shfbproj`
     - Click build
