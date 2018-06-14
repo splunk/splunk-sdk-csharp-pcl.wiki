@@ -50,8 +50,8 @@ these steps are only meant to be taken by the SDK maintainers.
 - [ ] Push from MyGet to NuGet
 - [ ] Create a zip file and MD5 and SHA-512 hashes for the docs team
   - `curl 'https://codeload.github.com/splunk/splunk-sdk-csharp-pcl/zip/master' > splunk_sdk_csharp_pcl-2.2.8.zip`
-  - `md5 splunk_sdk_csharp_pcl-2.2.8-beta.zip >  splunk_sdk_csharp_pcl-2.2.8.zip.md5`
-  - `shasum -a 512 splunk_sdk_csharp_pcl-2.2.8-beta.zip > splunk_sdk_csharp_pcl-2.2.8.zip.sha512`
+  - `md5 splunk_sdk_csharp_pcl-2.2.8.zip >  splunk_sdk_csharp_pcl-2.2.8.zip.md5`
+  - `shasum -a 512 splunk_sdk_csharp_pcl-2.2.8.zip > splunk_sdk_csharp_pcl-2.2.8.zip.sha512`
   - Generate & email files to the docs team to stage for posting to the website
     - Open the project file in Sandcastle `docs/Splunk.Client/Splunk.Client.shfbproj`
     - Click build
